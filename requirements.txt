@@ -1,0 +1,6 @@
+aiogram==3.22.0
+pyrogram==2.0.106
+phonenumbers
+requests
+beautifulsoup4
+tgcrypto
